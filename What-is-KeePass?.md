@@ -6,6 +6,6 @@ The opening screen consists of the following sections:
 1. Access all functions in the menu.
 2. Quickly access the main functions like creating a database or adding a new entry.
 3. Quickly access an entry with the keyword search bar.
-4. View your database folder structure.
-5. View entry details
+4. View and manage your database folder structure.
+5. View and edit entry details.
 
