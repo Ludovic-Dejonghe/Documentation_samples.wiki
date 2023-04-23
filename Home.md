@@ -1,1 +1,1 @@
-Welcome to my documentation pages!
+Welcome to my documentation sample repository!
