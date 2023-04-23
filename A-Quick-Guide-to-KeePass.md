@@ -1,3 +1,12 @@
+# Table of Contents
+
+[What is KeePass?](#)  
+[Create a new database](#)  
+[Create a new entry](#)  
+[Features of the password generator](#)  
+[Main shortcuts](#) 
+
+
 # What is KeePass?
 
 KeePass is a password vault, i.e. a software program used to store a large amount of passwords. Its main benefit is that the user only needs to remember one master password to access all their passwords. 
