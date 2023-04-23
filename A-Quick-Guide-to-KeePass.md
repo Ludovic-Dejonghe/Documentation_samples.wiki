@@ -1,8 +1,8 @@
-# Summary
+# What is KeePass?
 
 KeePass is a password vault, i.e. a software program used to store a large amount of passwords. Its main benefit is that the user only needs to remember one master password to access all their passwords. 
 
-# Overview
+##  Overview
 
 ![KeePass opening screen](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/a4997c4b5408cbef252f00d27f490766e30675ee/overview_keepass.png)
 
@@ -13,13 +13,13 @@ The opening screen consists of the following sections:
 4. View and manage your database folder structure.
 5. View and edit entry details.
 
-## Summary
+# Create a new database
 In KeePass, password entries are stored in databases. To create a new, empty database, take the following steps.
 
-### Prerequisites
+## Prerequisites
 There are no prerequisites for this task.
 
-### Steps
+## Steps
 1. In the menu, click **Database** > **New Database**.
 2. Enter a name and a description for your database.
 3. Move the slider to the left or to the right to lower or raise the decryption time.
@@ -28,30 +28,32 @@ There are no prerequisites for this task.
 6. Click **Done**.
 7. Save the database on your computer.
 
-### Result
+## Result
 You have created a new, empty database.
 
-# Summary
+# Create a new entry
 
 An entry contains all the information you need to log into a website or a software application.
 
-# Prerequisites
+## Prerequisites
 
 Before you create an entry, you must create and open a database.
 
-# Steps
+## Steps
 1. In the menu, click **New Entry**.
 2. Assign a title to the entry.
 3. Enter your username.
 4. Enter your password or create a new password with the password generator.
 5. Click **OK** to confirm.
 
-# Result
+## Result
 
 The password for this website or application is stored in this entry. You don't need to remember it anymore.
 
+# Features of the password generator
 ![Overview of the password generator features](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/1806039a5f0fb2b20fa95264473a8c544a257899/password_generator_small.png)
 
+# Main shortcuts
 | Action | Shortcut |
 --- | ---
 | New database | Ctrl + Shift + N |
