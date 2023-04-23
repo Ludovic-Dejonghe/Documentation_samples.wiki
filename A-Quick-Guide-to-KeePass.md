@@ -22,7 +22,7 @@ In KeePass, you can:
 
 ![KeePass opening screen](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/a4997c4b5408cbef252f00d27f490766e30675ee/overview_keepass.png)
 
-The opening screen consists of the following sections:
+The user interface consists of the following elements:
 1. Access all functions from the menu.
 2. Quickly access the main functions like creating a database or adding a new entry.
 3. Quickly access an entry from the search bar.
