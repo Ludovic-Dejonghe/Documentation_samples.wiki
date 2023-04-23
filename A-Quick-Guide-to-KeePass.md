@@ -4,7 +4,7 @@
 [Create a new database](#create-a-new-database)  
 [Create a new entry](#create-a-new-entry)  
 [Generate a random password](#generate-a-random-password)  
-[Main shortcuts](#) 
+[Main shortcuts](#main-shortcuts) 
 
 
 # What is KeePass?
