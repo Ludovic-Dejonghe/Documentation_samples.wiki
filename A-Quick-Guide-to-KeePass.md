@@ -10,7 +10,7 @@
 # What is KeePass?
 
 KeePass is a password vault, i.e. a software program used to store many passwords. 
-In other words, you don't need to remember all your passwords to log into your favorite websites and software application.
+In other words, you don't need to remember all your passwords to log into your favorite websites and software applications.
 KeePass does it for you!
 
 In KeePass, you can:
