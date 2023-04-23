@@ -1,9 +1,9 @@
 # Table of Contents
 
-[What is KeePass?](#)  
-[Create a new database](#)  
-[Create a new entry](#)  
-[Features of the password generator](#)  
+[What is KeePass?](#what-is-keepass)  
+[Create a new database](#create-a-new-database)  
+[Create a new entry](#create-a-new-entry)  
+[Generate a random password](#generate-a-random-password)  
 [Main shortcuts](#) 
 
 
@@ -59,7 +59,7 @@ Before you create an entry, you must create and open a database.
 
 The password for this website or application is stored in this entry. You don't need to remember it anymore.
 
-# Features of the password generator
+# Generate a random password
 ![Overview of the password generator features](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/1806039a5f0fb2b20fa95264473a8c544a257899/password_generator_small.png)
 
 # Main shortcuts
