@@ -76,7 +76,8 @@ To generate a random password, take the following steps.
 
 ##Steps
 
-1. In the entry pane, click Generate a password > Open Password Generator.
+1. In the **Edit Entry** dialog, click **Generate a password** > **Open Password Generator**.
+![Access the Password Generator from the Edit Entry dialog](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/132cc4ca76d2b76dcec7bb7d744ffea423e87846/edit_entry_generate_password.png)
 2. 
 
 # Main shortcuts
