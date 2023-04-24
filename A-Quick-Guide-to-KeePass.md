@@ -67,7 +67,7 @@ Before you create an entry, you must create and open a database.
 The password for this website or application is stored in this entry. You don't need to remember it anymore.
 
 # Generating a random password
-![Overview of the password generator features](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/1806039a5f0fb2b20fa95264473a8c544a257899/password_generator_small.png)
+![Features of the password generator](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/34b846d9fc9356a1a809ad2fa6a4d7479378d998/keepass_password_generator.pdf)
 
 # Main shortcuts
 | Action | Shortcut |
