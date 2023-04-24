@@ -29,7 +29,7 @@ The user interface consists of the following elements:
 4. View and manage your database folder structure.
 5. View and edit entry details.
 
-# Create a new database
+# Creating a new database
 In KeePass, password entries are stored in databases. To create a new, empty database, take the following steps.
 
 ## Prerequisites
@@ -47,7 +47,7 @@ There are no prerequisites for this task.
 ## Result
 You have created a new, empty database.
 
-# Create a new entry
+# Creating a new entry
 
 An entry contains all the information you need to log into a website or a software application.
 
@@ -66,7 +66,7 @@ Before you create an entry, you must create and open a database.
 
 The password for this website or application is stored in this entry. You don't need to remember it anymore.
 
-# Generate a random password
+# Generating a random password
 ![Overview of the password generator features](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/1806039a5f0fb2b20fa95264473a8c544a257899/password_generator_small.png)
 
 # Main shortcuts
