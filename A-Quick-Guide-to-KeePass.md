@@ -53,7 +53,7 @@ An entry contains all the information you need to log into a website or a softwa
 
 ## Prerequisites
 
-Before you create an entry, you must create and open a database.
+Before you create an entry, you must create a database.
 
 ## Steps
 1. In the menu, click **New Entry**.
