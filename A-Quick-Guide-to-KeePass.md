@@ -72,10 +72,6 @@ The password for this website or application is stored in this entry. You don't 
 
 When you create a new entry, a password is automatically generated. You can replace it with a password of your choice or generate a new random password.
 
-
-## Setting up the Password Generator
-![Features of the password generator](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/274bd5232fedd0e5bc561dab2c451b095d38edbc/keepass_password_generator.png)
-
 To generate a random password, take the following steps.
 
 ##Steps
