@@ -20,8 +20,9 @@ In KeePass, you can:
 
 ##  The user interface
 
+![Overview of the KeePass user interface](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/5df87d37a2c8224a7d8cb1d80f9c8aa2a60d262a/keepass_ui_overview.png)
 
-The user interface consists of the following elements:
+The user interface consists of the following main elements:
 1. Access all functions from the menu.
 2. Quickly access the main functions like creating a database or adding a new entry.
 3. Quickly access an entry from the search bar.
