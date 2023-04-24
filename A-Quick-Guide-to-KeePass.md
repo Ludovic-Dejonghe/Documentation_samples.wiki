@@ -20,7 +20,6 @@ In KeePass, you can:
 
 ##  The user interface
 
-![KeePass opening screen](https://github.com/Ludovic-Dejonghe/Documentation_samples/blob/a4997c4b5408cbef252f00d27f490766e30675ee/overview_keepass.png)
 
 The user interface consists of the following elements:
 1. Access all functions from the menu.
