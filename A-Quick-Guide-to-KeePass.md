@@ -6,6 +6,7 @@
 [Generating a random password](#generating-a-random-password)  
 [Main shortcuts](#main-shortcuts) 
 
+***
 
 # What is KeePass?
 
@@ -29,6 +30,8 @@ The user interface consists of the following main elements:
 4. View and manage your database folder structure.
 5. View and edit entry details.
 
+***
+
 # Creating a new database
 In KeePass, password entries are stored in databases. To create a new, empty database, take the following steps.
 
@@ -36,16 +39,18 @@ In KeePass, password entries are stored in databases. To create a new, empty dat
 There are no prerequisites for this task.
 
 ## Steps
-1. In the menu, click **Database** > **New Database**.
-2. Enter a name and a description for your database.
-3. Move the slider to the left or to the right to lower or raise the decryption time.
-4. Select the database format.
-5. Set a password for this database.
-6. Click **Done**.
-7. Save the database on your computer.
+1. In the menu, click **File** > **New**.
+2. Save your database.
+3. Enter a master password.
+4. Enter a name and a description for your database.
+5. Click **OK**.
+> **Emergency sheet**  
+  It is important that you remember the master password as there is no way to recover it if you forget it. Click **Print** to generate an emergency sheet that you can fill out with the database information. Print it or store the file on a data storage device.
 
 ## Result
-You have created a new, empty database.
+Your database is ready. You can now create and store entries.
+
+***
 
 # Creating a new entry
 
@@ -65,6 +70,8 @@ Before you create an entry, you must create a database.
 ## Result
 
 The password for this website or application is stored in this entry. You don't need to remember it anymore.
+
+***
 
 # Generating a random password
 
@@ -91,6 +98,8 @@ To generate a random password, take the following steps.
 ## Result
 
 You have created a new customized random password.
+
+***
 
 # Main shortcuts
 | Action | Shortcut |
