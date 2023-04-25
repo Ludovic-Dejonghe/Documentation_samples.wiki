@@ -54,22 +54,22 @@ Your database is ready. You can now create and store entries.
 
 # Creating a new entry
 
-An entry contains all the information you need to log into a website or a software application.
+An entry contains all credentials you need to log into a website or a software application.
 
 ## Prerequisites
 
 Before you create an entry, you must create a database.
 
 ## Steps
-1. In the menu, click **New Entry**.
-2. Assign a title to the entry.
-3. Enter your username.
-4. Enter your password or create a new password with the password generator.
-5. Click **OK** to confirm.
+1. In the main menu, click **Entry** > **Add Entry**.
+2. Enter a title.
+3. Enter a user name.
+> A password has been automatically generated. You can overwrite it with a password of your choice or generate a new random password.
+4. Click **OK** to confirm.
 
 ## Result
 
-The password for this website or application is stored in this entry. You don't need to remember it anymore.
+Your new entry is ready. You can now use the credentials stored in the entry to log into the corresponding application or website.
 
 ***
 
