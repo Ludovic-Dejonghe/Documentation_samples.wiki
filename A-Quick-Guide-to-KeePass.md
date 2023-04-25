@@ -126,14 +126,11 @@ You can now proceed with using the website or application.
 # Main shortcuts
 | Action | Shortcut |
 --- | ---
-| New database | Ctrl + Shift + N |
+| New database | Ctrl + N |
 | Open database | Ctrl + O |
 | Save database | Ctrl + S |
-| Save database as | Ctrl + Shift + S |
 | Close database | Ctrl + W |
 | Lock database | Ctrl + L |
-| New entry| Ctrl + N |
-| Edit entry | Ctrl + E |
-| Delete entry | Del |
+| New entry| Ctrl + I |
 | Copy username | Ctrl + B |
 | Copy password | Ctrl + C |
