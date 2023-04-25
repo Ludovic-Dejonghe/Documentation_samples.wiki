@@ -66,7 +66,7 @@ Before you create an entry, you must create a database.
 1. In the menu, click **Entry** > **Add Entry**.
 2. Enter a title.
 3. Enter a user name.
-> A password has been automatically generated. You can overwrite it with a password of your choice or [generate a random password  ](#generating-a-random-password).
+> A password has been automatically generated. You can overwrite it with a password of your choice or [generate a random password](#generating-a-random-password).
 4. Click **OK** to confirm.
 
 ## Result
