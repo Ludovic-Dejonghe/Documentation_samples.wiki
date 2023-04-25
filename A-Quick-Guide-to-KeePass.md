@@ -34,6 +34,7 @@ The user interface consists of the following main elements:
 ***
 
 # Creating a new database
+
 In KeePass, password entries are stored in databases. To create a new, empty database, take the following steps.
 
 ## Prerequisites
@@ -76,11 +77,11 @@ Your new entry is ready. You can now use the credentials stored in the entry to 
 
 # Generating a random password
 
-## Summary
-
-When you create a new entry, a password is automatically generated. You can replace it with a password of your choice or generate a new random password.
-
 To generate a random password, take the following steps.
+
+## Prerequisites
+
+There are no prerequisites for this task.
 
 ## Steps
 
@@ -103,8 +104,6 @@ You have created a new customized random password.
 ***
 # Logging into a website or an application
 
-## Summary
-
 Once you have stored credentials in an entry, you can use them to log into the corresponding website or a software application. To do so, take the following steps.
 
 ## Prerequisites
@@ -120,7 +119,7 @@ Once you have stored credentials in an entry, you can use them to log into the c
 
 ## Result
 
-You are now logged into the website or application.
+You can now proceed with using the website or application.
 
 ***
 
