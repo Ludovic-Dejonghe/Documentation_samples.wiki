@@ -105,8 +105,7 @@ You have created a new customized random password.
 
 ## Summary
 
-Once you have stored credentials in an entry, you can use them to log into the corresponding website or a software application.  
-To do so, take the following steps.
+Once you have stored credentials in an entry, you can use them to log into the corresponding website or a software application. To do so, take the following steps.
 
 ## Prerequisites
 
@@ -118,6 +117,10 @@ To do so, take the following steps.
 2. Paste the user name into the login page of the application (Ctrl + V).
 3. In KeePass, right-click the entry and click **Copy Password**.
 4.  Paste the password into the login page of the application (Ctrl + V).
+
+## Result
+
+You are now logged into the website or application.
 
 ***
 
