@@ -81,7 +81,7 @@ To generate a random password, take the following steps.
 
 ## Prerequisites
 
-There are no prerequisites for this task.
+The Password Generator is accessible from the **Edit Entry** dialog. To open the **Edit Entry** dialog from the menu, click **Entry** > **Add Entry**.
 
 ## Steps
 
@@ -132,5 +132,5 @@ You can now proceed with using the website or application.
 | Close database | Ctrl + W |
 | Lock database | Ctrl + L |
 | New entry| Ctrl + I |
-| Copy username | Ctrl + B |
+| Copy user name | Ctrl + B |
 | Copy password | Ctrl + C |
