@@ -1,5 +1,4 @@
-# Managing entries
-
+# Summary
 KeePass allows you to organize your entries according to your preferences. You can create grouping folders, called groups, and assign your entries to those groups.
 
 ## Creating a group
