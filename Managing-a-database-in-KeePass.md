@@ -29,18 +29,43 @@ To assign an entry to a new group, the database must contain at least 2 groups a
 The entry is now assigned to the new group.
 
 # Sorting entries
-You can sort all entries of a group or move specific entries up or down the list.
+You can sort all entries of a group alphabetically or move specific entries up or down the list.
 
-* By title or user name
-* By moving a specific entry to the top or to the bottom of the list
-* By moving a specific entry one item up or down the list
-  
--	Right-click > Rearrange > Move to top/bottom OR one up / one down
+## Sorting all entries
 
-# Deleting entries
+### By title 
+Click the User Name column header to sort
 
--	Moving to the recycle bin
-If no recycle bin, will be created.
--	Deleting from recycle bin
--	Empty recycle bin : right-click >Empty recycle bin
+### By user name
 
+## Moving an entry up or down the list
+
+### Steps
+1. Right-click the entry of your choice.
+2. Select **Rearrange**.
+3. You can choose to move the entry one step up or down or move it to the top or the bottom of the list.
+
+# Deleting an entry from a group
+
+## Prerequisites
+There are no prerequisites for this task.
+
+## Steps
+1. Right-click the entry.
+2. Select **Delete Entry**. 
+
+## Result
+The entry has been removed from its previous group. It is now stored in the folder **Recycle Bin** and can be recovered from here.
+
+# Deleting an entry from a database
+
+## Prerequisites
+The entry to be deleted must be stored in the folder **Recycle Bin**.
+
+## Steps
+1. In the Recycle Bin, right-click the entry you want to delete from the database.
+2. Select **Delete Entry**.
+3. In the dialog box, click **Delete** to confirm.
+
+## Result
+The entry has been permanently deleted from the database. I cannot be recovered.
