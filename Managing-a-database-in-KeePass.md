@@ -60,17 +60,17 @@ There are no prerequisites for this task.
 2. Select **Delete Entry**. 
 
 ## Result
-The entry has been removed from its previous group. It is now stored in the folder **Recycle Bin** and can be recovered from here.
+The entry has been removed from its previous group. It is now stored in the **Recycle Bin** folder and can be recovered from here.
 
 # Deleting an entry from a database
 
 ## Prerequisites
-The entry to be deleted must be stored in the folder **Recycle Bin**.
+The entry to be deleted must be stored in the **Recycle Bin** folder.
 
 ## Steps
-1. In the Recycle Bin, right-click the entry you want to delete from the database.
+1. In the **Recycle Bin** folder, right-click the entry of your choice.
 2. Select **Delete Entry**.
 3. In the dialog box, click **Delete** to confirm.
 
 ## Result
-The entry has been permanently deleted from the database. I cannot be recovered.
+The entry has been permanently deleted from the database. It cannot be recovered.
