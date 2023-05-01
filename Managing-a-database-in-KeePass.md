@@ -29,18 +29,23 @@ To assign an entry to a new group, the database must contain at least 2 groups a
 The entry is now assigned to the new group.
 
 # Sorting entries
-You can sort all entries of a group alphabetically or move specific entries up or down the list.
+You can sort all entries of a group alphabetically by title or by user name in ascending or descending order. You can also move specific entries up or down the list.
 
-## Sorting all entries
+## Prerequisites
+There are no prerequisites for this task.
 
-### By title 
-Click the User Name column header to sort
+## Steps
 
-### By user name
+### Sorting all entries alphabetically
+#### By title 
+1. Click the **Title** column header to sort the entries in ascending order.
+2. Click again to sort them in descending order.
 
-## Moving an entry up or down the list
+#### By user name
+1. Click the **User Name** column header to sort the entries in ascending order.
+2. Click again to sort them in descending order.
 
-### Steps
+### Moving an entry up or down the list
 1. Right-click the entry of your choice.
 2. Select **Rearrange**.
 3. You can choose to move the entry one step up or down or move it to the top or the bottom of the list.
