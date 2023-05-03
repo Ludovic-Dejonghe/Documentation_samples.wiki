@@ -1,3 +1,3 @@
 Welcome to my documentation sample repository!
 
-Contact: [Ludovic Dejonghe](ludovic.dejonghe@outlook.com)
+If you have any questions or feedback, you can reach out to me [here](ludovic.dejonghe@outlook.com).
