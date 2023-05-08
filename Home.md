@@ -1,6 +1,6 @@
 Welcome to my documentation sample repository!
 
-This is a wiki space where I document applications that I use and like. Hopefully, you will enjoy using them, too!
+This is a wiki space where I document applications that I use and like. My goal is to provide the readers with structured, easy-to-follow information so that they can quickly enjoy the benefits of the applications described.
 
 To open a whole documentation page, click one of the numbered links in the side bar. 
 
